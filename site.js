@@ -405,10 +405,14 @@
     containerElement.innerHTML = (window.CATEGORIES || [])
       .map(function (category) {
         var categoryProjects = projectsInCategory(category.id);
-        var featuredProjects = categoryProjects.filter(function (project) {
+        // A project can stay in the work page listing but out of the rolling row.
+        var reelProjects = categoryProjects.filter(function (project) {
+          return !project.hideFromReel;
+        });
+        var featuredProjects = reelProjects.filter(function (project) {
           return project.featured;
         });
-        var otherProjects = categoryProjects.filter(function (project) {
+        var otherProjects = reelProjects.filter(function (project) {
           return !project.featured;
         });
         var orderedProjects = featuredProjects.concat(otherProjects);

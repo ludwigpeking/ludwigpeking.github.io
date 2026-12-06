@@ -3,7 +3,7 @@
 
    Each project:
      id, title, category, year, context, summary, tags, thumb
-     optional: featured, thumbInPage (true = add the still beside the motion clip), thumbMotion (silent H.264 video, 800 x 450, shown on hover), youtube [{id, label, start (seconds, optional)}], videoPending (string), links [{label, url}], body (HTML),
+     optional: featured, hideFromReel (true = listed on the work page but not in the home page rolling row), thumbInPage (true = add the still beside the motion clip), thumbMotion (silent H.264 video, 800 x 450, shown on hover), youtube [{id, label, start (seconds, optional)}], videoPending (string), links [{label, url}], body (HTML),
                fragment (HTML file loaded into the body), gallery [{src, caption}],
                copyPending (true = body is placeholder text, still to be written)
 
@@ -133,6 +133,7 @@ window.PROJECTS = [
   },
   {
     id: "altrovia",
+    hideFromReel: true,
     title: "Altrovia: branding and website (team)",
     category: "web",
     year: "2026",
