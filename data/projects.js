@@ -43,6 +43,23 @@ window.CATEGORIES = [
 window.PROJECTS = [
   /* ================================================================ web */
   {
+    id: "urbanmaster",
+    featured: true,
+    title: "UrbanMaster: a sketch-board for station districts",
+    category: "web",
+    year: "2026",
+    context: "Tool and study, Beijing South Station and the CBD at Guomao",
+    summary:
+      "Draw a station district in plan over the survey: tracks, platforms, halls, buildings, open space, level by level. The quantities update as you draw (GFA by program against the targets, FAR, coverage), the 3D view builds the buildings from a template library, and a same-scale comparison with Grand Central, Penn Station, Tokyo, Kyoto and Osaka keeps the size honest. The geometry toolkit is Python, running in the browser through Pyodide; the desktop version writes USD models and specification sheets.",
+    tags: ["product", "architecture + urbanism", "transit", "web app", "Python", "three.js", "research"],
+    thumb: "img/projects/urbanmaster.jpg",
+    thumbMotion: "img/projects/motion/urbanmaster.mp4",
+    links: [
+      { label: "Live", url: "https://ludwigpeking.github.io/urbanDesign/" },
+      { label: "Code", url: "https://github.com/ludwigpeking/urbanDesign" }
+    ],
+  },
+  {
     id: "parcbalance",
     featured: true,
     title: "ParcBalance: a behavior-model driven parking-space pricing simulator",
