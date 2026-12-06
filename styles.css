@@ -458,7 +458,7 @@ button {
   flex: none;
   display: block;
   height: 100%;
-  margin-right: 0;
+  margin-right: 12px;
   border-radius: 0;
   overflow: hidden;
 }
