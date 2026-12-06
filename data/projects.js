@@ -298,6 +298,23 @@ window.PROJECTS = [
     links: [{ label: "Live", url: "https://the-last-day-of-ais.vercel.app/" }, { label: "Code", url: "https://github.com/ludwigpeking/theLastDayOfAIs" }],
   },
   {
+    id: "glimpses-of-this-century",
+    featured: true,
+    title: "Glimpses of This Century: 115 futures on one chart",
+    category: "games",
+    year: "2026",
+    context: "Independent project, companion to The Last Day of AIs",
+    summary:
+      "Alfred Barr's 1936 diagram of modern art, turned toward the century we are partly through. The real past of AI sits above a red 2027 line; below it, 115 futures played by the engine of The Last Day of AIs unfold one after another, each technology and event at the season it happened, until the sheet shows how many roads lead to only five endings. Choose a role and intervene at the turning points, or watch the histories accumulate.",
+    tags: ["simulation", "history", "systems modelling", "ML+AI", "research", "generative art", "web app"],
+    thumb: "img/projects/glimpses-of-this-century.jpg",
+    thumbMotion: "img/projects/motion/glimpses-of-this-century.mp4",
+    links: [
+      { label: "Live", url: "https://www.rattenstadt.com/futureHistory/" },
+      { label: "Code", url: "https://github.com/ludwigpeking/futureHistory" }
+    ],
+  },
+  {
     id: "malthusian-world",
     title: "Malthusian World",
     category: "games",
