@@ -43,6 +43,22 @@ window.CATEGORIES = [
 window.PROJECTS = [
   /* ================================================================ web */
   {
+    id: "repository-of-consciousness",
+    featured: true,
+    title: "The Repository of Consciousness: a street, a crypt and a valley to talk in",
+    category: "web",
+    year: "2026",
+    context: "Web experience, conversational avatars and memorials",
+    summary:
+      "Three places in the browser, each with someone to talk to. On a Bloomsbury street my avatar keeps a seat outside a café and answers questions about cities, by text or by voice, in my own cloned voice in English or Chinese, with a retrieval chatbot behind it. After a couple of questions he leads the way through the bookshop next door into a crypt, a domed rotunda with marble busts of five architects who died in 2025: Dennis Crompton, Léon Krier, Ricardo Scofidio, Robert A. M. Stern and Kongjian Yu. Walk up to a bust and speak with it, read the tributes collected in its forum, light a candle. Beyond the crypt is Peach Blossom Spring, a valley where a visitor can raise a memorial of their own: a stone or a bust carved from a photograph, which then speaks from the papers given to it.",
+    tags: ["product", "ML+AI", "webGL + three.js", "web app", "architecture + urbanism", "history"],
+    thumb: "img/projects/repository-of-consciousness.jpg",
+    thumbMotion: "img/projects/motion/repository-of-consciousness.mp4",
+    links: [
+      { label: "Live", url: "https://consciousness.dcdecisive.com/" }
+    ],
+  },
+  {
     id: "urbanmaster",
     featured: true,
     title: "UrbanMaster: a sketch-board for station districts",
