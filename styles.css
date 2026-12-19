@@ -298,6 +298,23 @@ button {
   margin-bottom: 6px;
 }
 
+/* The site's QR code stands to the left of the name and the roles line, as
+   tall as the two together; on a white tile in both themes, since a phone
+   reads dark modules on a light ground most reliably. */
+.home-hero-title {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: 14px;
+}
+
+.home-qr {
+  grid-row: 1 / span 2;
+  align-self: start;
+  width: 60px;
+  height: 60px;
+  border-radius: 3px;
+}
+
 /* One blank line (1.5em at 14px) between the name block and the lede. */
 .home-hero .eyebrow {
   margin-bottom: calc(12px + 1.5em);
