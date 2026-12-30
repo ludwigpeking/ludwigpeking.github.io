@@ -467,6 +467,10 @@
   /* Fastest coast after a flick; at this speed a row coasts roughly 600 px. */
   var FLING_MAXIMUM_SPEED_PIXELS_PER_SECOND = 1800;
 
+  /* Each row starts this share of a card further along than the row above,
+     so the card edges of the three rows do not line up. */
+  var REEL_STARTING_SHIFT_CARDS_PER_ROW = 0.37;
+
   function wireProjectReels() {
     var viewportElements = document.querySelectorAll(".reel-viewport");
     if (viewportElements.length === 0) {
@@ -475,13 +479,15 @@
     /* Visitors who ask for less motion get still rows they can still drag. */
     var prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-    var reels = Array.prototype.map.call(viewportElements, function (viewportElement) {
+    var reels = Array.prototype.map.call(viewportElements, function (viewportElement, rowIndex) {
       var trackElement = viewportElement.querySelector(".reel-track");
       return {
         viewportElement: viewportElement,
         trackElement: trackElement,
         cardsPerPass: Number(trackElement.getAttribute("data-cards-per-pass")) || 1,
         passWidthPixels: 0,
+        startingShiftCards: (rowIndex * REEL_STARTING_SHIFT_CARDS_PER_ROW) % 1,
+        hasStartingShift: false,
         scrollOffsetPixels: 0,
         flingVelocityPixelsPerSecond: 0,
         isPressed: false,
@@ -496,6 +502,11 @@
 
     function measureReel(reel) {
       reel.passWidthPixels = reel.trackElement.scrollWidth / 2;
+      if (!reel.hasStartingShift && reel.passWidthPixels > 0) {
+        var cardStepPixels = reel.passWidthPixels / reel.cardsPerPass;
+        reel.scrollOffsetPixels += reel.startingShiftCards * cardStepPixels;
+        reel.hasStartingShift = true;
+      }
     }
 
     function rollingSpeedPixelsPerSecond(reel) {
